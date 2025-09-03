@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BlueCoderShop</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="BarraProductos">
+    <aside>
+      <header>
+        <h1 class="logo">BlueCoderShop</h1>
+      </header>
+      <nav>
+        <ul>
+          <li>
+            <button class="BotonMenu BotonCategoria active" type="button">
+              <i class="bi bi-suit-diamond-fill"></i>
+              Todos los Productos
+            </button>
+          </li>
+          <li>
+            <a class="BotonMenu BotonCarrito" href="./carrito.html">
+              <i class="bi bi-cart-fill"></i>
+              Carrito
+              <span class="CantidadCarrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <footer>
+        <p class="TextoFooter">© 2025 CoderShop</p>
+      </footer>
+    </aside>
+
+    <main>
+      <h2 class="TituloPrincipal">Todos los Productos</h2>
+      <section class="ContenedorProductos">
+        <article class="Producto">
+          <img class="ProductoImagen" src="./Imagenes/GalaxyZFold7.jpg" alt="Samsung Galaxy ZFold 7">
+          <div class="ProductoDetalles">
+            <h3 class="ProductoTitulo">Samsung Galaxy ZFold 7</h3>
+            <p class="ProductoPrecio">$45,999.00 MXN</p>
+            <button class="AgregarCarrito" type="button">Agregar al Carrito</button>
+          </div>
+        </article>
+        <article class="Producto">
+          <img class="ProductoImagen" src="./Imagenes/S25Ultra.jpg" alt="Samsung S25 Ultra">
+          <div class="ProductoDetalles">
+            <h3 class="ProductoTitulo">Samsung S25 Ultra</h3>
+            <p class="ProductoPrecio">$26,000.00 MXN</p>
+            <button class="AgregarCarrito" type="button">Agregar al Carrito</button>
+          </div>
+        </article>
+        <article class="Producto">
+          <img class="ProductoImagen" src="./Imagenes/iphone16.jpg" alt="Apple iPhone 16">
+          <div class="ProductoDetalles">
+            <h3 class="ProductoTitulo">IPhone 16</h3>
+            <p class="ProductoPrecio">$19,999.00 MXN</p>
+            <button class="AgregarCarrito" type="button">Agregar al Carrito</button>
+          </div>
+        </article>
+        <article class="Producto">
+          <img class="ProductoImagen" src="./Imagenes/SonyXperiaV.jpg" alt="Sony Xperia V">
+          <div class="ProductoDetalles">
+            <h3 class="ProductoTitulo">Sony Xperia V</h3>
+            <p class="ProductoPrecio">$14,280.00 MXN</p>
+            <button class="AgregarCarrito" type="button">Agregar al Carrito</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="app.js"></script>
+</body>
+</html>
